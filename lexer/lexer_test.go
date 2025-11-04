@@ -30,12 +30,12 @@ func TestNextToken(t *testing.T) {
 		tok := l.NextToken()
 
 		if tok.Type != tt.expectedType {
-			t.Fatal("tests[%d] - TokenType wrong. Expected=%q, got=%q",
+			t.Fatalf("tests[%d] - TokenType wrong. Expected=%q, got=%q",
 				i, tt.expectedType, tok.Type)
 		}
 
 		if tok.Literal != tt.expectedLiteral {
-			t.Fatal("tests[%d] - Literal wrong. Expected %q, got=%q",
+			t.Fatalf("tests[%d] - Literal wrong. Expected %q, got=%q",
 				i, tt.expectedLiteral, tok.Literal)
 		}
 	}
